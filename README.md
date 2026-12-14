@@ -1,6 +1,6 @@
-# Rohan M. Shenoy — Academic Website
+# Ariff Jazlan Johan — Academic Website
 
-A personal academic website for Rohan M. Shenoy.
+A personal academic website for Ariff Jazlan.
 
 ## File structure
 

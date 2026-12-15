@@ -5,46 +5,46 @@
 
 /* ── CUSTOM PROPERTIES ── */
 
-/* LIGHT MODE — Greenish */
+/* LIGHT MODE — Emerald Green */
 :root {
   --bg:                #ffffff;
-  --bg-card:           #f4f8f4;
-  --text:              #173b25;
+  --bg-card:           #f2faf5;
+  --text:              #202c25;
   --text-muted:        #465e4b;
   --text-light:        #647e69;
-  --accent:            #1b5e36;
-  --accent-hover:      #123d24;
-  --border:            #c8dbcc;
-  --border-light:      #e0ece2;
-  --link:              #1b5e36;
-  --link-hover:        #123d24;
-  --blockquote-bg:     #edf5ee;
-  --blockquote-border: #1b5e36;
-  --link-text:         #287a46;
-  --link-text-hover:   #164d2b;
-  --shadow:            0 1px 4px rgba(27,94,54,0.10);
+  --accent:            #007d45;
+  --accent-hover:      #005c32;
+  --border:            #a9d8b8;
+  --border-light:      #d9efe0;
+  --link:              #007d45;
+  --link-hover:        #005c32;
+  --blockquote-bg:     #e6f7ed;
+  --blockquote-border: #16b86c;
+  --link-text:         #008547;
+  --link-text-hover:   #005c32;
+  --shadow:            0 1px 4px rgba(0,125,69,0.12);
   --font-serif:        'EB Garamond', Georgia, 'Times New Roman', serif;
   --font-sans:         'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
   --header-h:          54px;
 }
 
-/* DARK MODE — Yellowish */
+/* DARK MODE — Sage Green */
 [data-theme="dark"] {
-  --bg:                #0f0f10;
-  --bg-card:           #1a1a1c;
-  --text:              #e8e6e3;
-  --text-muted:        #a8a6a3;
-  --text-light:        #96938a;
-  --accent:            #d4af37;
-  --accent-hover:      #e5c45b;
-  --border:            #383322;
-  --border-light:      #29271e;
-  --link:              #e5c45b;
-  --link-hover:        #f5df94;
-  --blockquote-bg:     #201e14;
-  --blockquote-border: #d4af37;
-  --link-text:         #e5c45b;
-  --link-text-hover:   #f5df94;
+  --bg:                #101611;
+  --bg-card:           #18201a;
+  --text:              #e0e8e1;
+  --text-muted:        #a8b8ab;
+  --text-light:        #8fa695;
+  --accent:            #8fc99a;
+  --accent-hover:      #b5dfbd;
+  --border:            #304536;
+  --border-light:      #233328;
+  --link:              #8fc99a;
+  --link-hover:        #b5dfbd;
+  --blockquote-bg:     #1b2b20;
+  --blockquote-border: #8fc99a;
+  --link-text:         #8fc99a;
+  --link-text-hover:   #b5dfbd;
   --shadow:            0 1px 4px rgba(0,0,0,0.45);
 }
 
